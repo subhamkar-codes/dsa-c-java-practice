@@ -19,6 +19,9 @@ This folder contains my Data Structures and Algorithms practice programs written
 | `20_circular_linkedlist.c` | Circular linked-list traversal, insertion, and deletion |
 | `21_DoublyLinkedList.c` | Doubly linked-list traversal, insertion, and deletion |
 | `24_StackInArray.c` | Array-based stack setup; manually adds three values and checks whether the stack is empty or full | 
+| `24_StackOpretion.c` | Array-based stack operations: `isFull`, `isEmpty`, `push` and `pop`, with overflow and underflow messages |
+| `27_stack_PeekOpretion.c` | Stack `peek(i)`: read the value at a position counted from the top, without removing it |
+| `28_StackOpretion_StackTop_StackBottom.c` | `stackTop` and `stackBottom`: read the top and bottom values of the stack |
 Each file is a separate program. Compile and run one at a time.
 
 ## Compile and run
@@ -58,3 +61,5 @@ Replace the source filename to compile another program. `timecomplx/problem2.c` 
 - The expanded `20_circular_linkedlist.c` example covers insertion at the beginning, end, index, and after a value; and deletion from the beginning, end, index, and by value.
 - The corrected `21_DoublyLinkedList.c` example fixes the cycle and disconnected node in the original. It includes the same insertion and deletion cases, displays forward and backward, and limits each traversal to 100 nodes.
 - These programs are for learning and practicing DSA concepts.
+- `27_stack_PeekOpretion.c`: `peek` only checks that the position isn't past the bottom of the stack. It doesn't reject 0 or negative positions, so `peek(sp, 0)` reads a slot above the top.
+- `28_StackOpretion_StackTop_StackBottom.c`: `stackTop` and `stackBottom` don't check for an empty stack. Calling `stackTop` on an empty stack reads `arr[-1]`, which is undefined behaviour. The Java version adds the check.
