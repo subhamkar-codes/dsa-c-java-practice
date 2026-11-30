@@ -19,6 +19,10 @@ This folder contains Java versions of my Data Structures and Algorithms practice
 | `CircularLinkedList.java` | Circular linked-list traversal, insertion, and deletion |
 | `DoublyLinkedList.java` | Doubly linked-list traversal, insertion, and deletion |
 | `StackInArray.java` | Array-based stack setup; manually adds three values and checks empty/full status | 
+| `StackOperation.java` | Stack class with `isFull`, `isEmpty`, `push`, `pop`, plus a `count()` method |
+| `StackPeekOperation.java` | Stack `peek(i)` from the top, plus `search(val)` and `display()` |
+| `StackTopBottom.java` | `stackTop()` and `stackBottom()` with empty-stack checks, plus `clear()` |
+
 
 Each Java file is a standalone program with its own `main` method.
 
@@ -51,6 +55,10 @@ Replace the class name with another program to run it. `ArrayADT` reads two inte
 - Streams and lambdas
 - Exceptions for invalid indexes and input
 - Automatic memory management for linked-list nodes
+- Private fields with a constructor that sets up the stack
+- `arr[++top]` and `arr[top--]` to change `top` and use it in one step
+- `Arrays.toString` and `Arrays.copyOf` to print part of an array
+
 
 The manual implementations are included so I can learn how the algorithms work before relying on Java’s built-in collections.
 
@@ -64,4 +72,4 @@ The manual implementations are included so I can learn how the algorithms work b
 
 ## Translation notes
 
-Some Java versions include safety checks or corrections, noted in their source code. For example, `ArrayDeletion.java` performs an actual deletion, while the supplied C version writes a value into the deleted position. The corrected doubly linked-list example also fixes a cycle and disconnected node in the original C code.
+Some Java versions include safety checks or corrections, noted in their source code. For example, `ArrayDeletion.java` performs an actual deletion, while the supplied C version writes a value into the deleted position. The corrected doubly linked-list example also fixes a cycle and disconnected node in the original C code.The stack programs add checks the C versions lack: `peek` rejects positions of 0 or less, and `stackTop` and `stackBottom` handle an empty stack instead of reading outside the array. The extra methods (`count`, `search`, `display`, `clear`) are additions and aren't in the C files.
